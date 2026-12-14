@@ -4,7 +4,8 @@
 #include "config.h"
 #include "game.h"
 
-typedef char Screen[HEIGHT][WIDTH];
+typedef char Screen_Line[WIDTH];
+typedef Screen_Line Screen[HEIGHT];
 
 
 void render(Game *game);

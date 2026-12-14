@@ -2,21 +2,21 @@
 
 #include <stdint.h>
 
-#include "obstacles.h"
+#include "lanes.h"
 
 typedef struct {
-	uint16_t x;
+	uint8_t x;
 	uint16_t y;
 } Player;
 
-enum game_status {
+typedef enum {
 	ONGOING, OVER, WON
-};
+} Game_status;
 
 typedef struct {
-	enum game_status status;
-	Obstacles *obstacles;
+	Game_status status;
 	Player player;
+	Lanes *lanes;
 } Game;
 
 Game *game_init(void);

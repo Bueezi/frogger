@@ -9,4 +9,4 @@
 #define MIN_CARS 3
 #define MAX_CARS 6
 
-#define LANE_DIRECTION_FORMULA log(rand() % 20)
+#define LANES 10

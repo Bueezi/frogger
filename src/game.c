@@ -1,7 +1,7 @@
 #include <stdlib.h>
 
 #include "game.h"
-#include "obstacles.h"
+#include "lanes.h"
 #include "xmalloc.h"
 #include "render.h"
 
@@ -9,8 +9,7 @@ Game *game_init(void) {
 	Game *game = xcalloc(1, sizeof(*game));
 
 	game->player.x = rand() % WIDTH;
-	game->obstacles = xcalloc(1, sizeof(*(game->obstacles)));
-	obstacles_init(game->obstacles);
+	lanes_init(game->lanes);
 	render(game);
 	return game;
 }
